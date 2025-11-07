@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@supabase/supabase-js": "^2.80.0",
     "expo": "^54.0.1",
     "next": "~14.0.4",
     "react": "19.1.0",
